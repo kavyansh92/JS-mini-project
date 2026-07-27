@@ -1,0 +1,47 @@
+* {
+  text-align: center;
+}
+
+.box {
+  height: 150px;
+  width: 150px;
+  border: 10px solid black;
+  border-radius: 20%;
+  margin-bottom: 20px;
+}
+
+.red {
+  background-color: #d95980;
+}
+
+.yellow {
+  background-color: #f99b45;
+}
+
+.green {
+  background-color: #63aac0;
+}
+
+.purple {
+  background-color: #819ff9;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.container1 {
+  display: flex;
+  flex-direction: column;
+  margin-right: 40px;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: column;
+}
+
+.flash {
+  background-color: white;
+}
